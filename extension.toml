@@ -1,0 +1,7 @@
+id = "salesforce-org-deploy"
+name = "Salesforce Org Deploy"
+version = "0.1.0"
+schema_version = 1
+authors = ["Your Name <you@example.com>"]
+description = "Salesforce workflow kit for Zed: pick a default org with the `sf` CLI and retrieve/deploy/diff Apex, LWC, Aura and package.xml manifests against it."
+repository = "https://github.com/your-name/zed-sf-org-deploy"

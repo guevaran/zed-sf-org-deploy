@@ -1,0 +1,17 @@
+// Suggested keybindings for the Salesforce Org Deploy kit.
+// Copy these into your Zed keymap (`zed: open keymap`) or your project's
+// `.zed/keymap.json`. Adjust keys to taste / avoid conflicts.
+// On macOS, replace "ctrl-alt" with "cmd-alt" if you prefer.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-alt-o": ["task::Spawn", { "task_name": "SF: Set Default Org" }],
+      "ctrl-alt-i": ["task::Spawn", { "task_name": "SF: Show Default Org" }],
+      "ctrl-alt-r": ["task::Spawn", { "task_name": "SF: Retrieve This File" }],
+      "ctrl-alt-d": ["task::Spawn", { "task_name": "SF: Deploy This File" }],
+      "ctrl-alt-v": ["task::Spawn", { "task_name": "SF: Deploy This File (validate only)" }],
+      "ctrl-alt-shift-d": ["task::Spawn", { "task_name": "SF: Diff This File vs Org" }]
+    }
+  }
+]
